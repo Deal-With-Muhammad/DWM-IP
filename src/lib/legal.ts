@@ -49,7 +49,7 @@ export const PRIVACY: LegalDoc = {
           "Team Cymru and DNS servers :: receive your IP address, or the IP or domain you look up, as DNS queries.",
           "ipify and OpenStreetMap :: receive your IP address directly from your browser, as described above.",
           "RDAP registries, rdap.org and GeoJS :: receive the IP address you chose to look up, from my server, not your own IP.",
-          "Upstash :: runs the Redis database that holds the visit counter's daily codes and totals. The database is in the United States.",
+          "Cloudflare :: runs the database that holds the visit counter's daily codes and totals. The database is in the United States.",
         ],
         "I don't sell your data, and there are no ads or ad trackers on this site. Some of these providers are outside Malaysia, so your data may be handled in other countries, including the United States. Each of these services has its own privacy policy.",
       ],
